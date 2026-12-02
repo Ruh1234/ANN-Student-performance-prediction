@@ -1,0 +1,30 @@
+{
+  "framework": "tensorflow/keras",
+  "tensorflow_version": "2.22.0",
+  "architecture": [
+    5,
+    32,
+    16,
+    1
+  ],
+  "features": [
+    "study_hours_per_week",
+    "attendance_percentage",
+    "previous_exam_score",
+    "sleep_hours_per_night",
+    "attends_tutoring"
+  ],
+  "target": "final_exam_score",
+  "train_metrics": {
+    "mse": 49.948036193847656,
+    "rmse": 7.0673924607204075,
+    "mae": 5.696127414703369,
+    "r2": 0.6586346102557271
+  },
+  "test_metrics": {
+    "mse": 58.34235382080078,
+    "rmse": 7.638216664955294,
+    "mae": 6.091154098510742,
+    "r2": 0.5969853724935528
+  }
+}

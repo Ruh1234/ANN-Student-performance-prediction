@@ -1,0 +1,41 @@
+{
+  "numeric_features": [
+    "study_hours_per_week",
+    "attendance_percentage",
+    "previous_exam_score",
+    "sleep_hours_per_night"
+  ],
+  "binary_features": [
+    "attends_tutoring"
+  ],
+  "feature_columns": [
+    "study_hours_per_week",
+    "attendance_percentage",
+    "previous_exam_score",
+    "sleep_hours_per_night",
+    "attends_tutoring"
+  ],
+  "target_column": "final_exam_score",
+  "scaler": {
+    "study_hours_per_week": {
+      "mean": 16.181150000000002,
+      "std": 8.347759141080916
+    },
+    "attendance_percentage": {
+      "mean": 69.053575,
+      "std": 16.947512382924373
+    },
+    "previous_exam_score": {
+      "mean": 66.98657499999999,
+      "std": 14.734192123064469
+    },
+    "sleep_hours_per_night": {
+      "mean": 7.58285,
+      "std": 1.1847136267891916
+    }
+  },
+  "split_sizes": {
+    "train": 400,
+    "test": 100
+  }
+}
